@@ -1,0 +1,323 @@
+/* Reset y base */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Lato', sans-serif;
+    color: #2c3e50;
+    line-height: 1.6;
+    background: url('https://images.unsplash.com/photo-1564013799919-ab600027ffc6?auto=format&fit=crop&w=2070&q=80') no-repeat center center/cover;
+    position: relative;
+}
+
+body::before {
+    content: '';
+    position: fixed;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    background: linear-gradient(rgba(255,255,255,0.7), rgba(255,255,255,0.65));
+    z-index: 0;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    position: relative;
+    z-index: 1;
+}
+
+/* Logo */
+.logo-section {
+    text-align: center;
+    padding: 40px 0 20px 0;
+}
+
+.logo-circle {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 120px;
+    height: 120px;
+    border: 4px solid #d4af37;
+    border-radius: 50%;
+    background: white;
+    margin-bottom: 20px;
+    box-shadow: 0 6px 12px rgba(0,0,0,0.1);
+    overflow: hidden;
+}
+
+.logo-circle img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+/* Header */
+.header-section {
+    text-align: center;
+    padding: 20px 0 60px 0;
+}
+
+.header-section h1 {
+    font-family: 'Cormorant', serif;
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+}
+
+.header-section p {
+    font-size: 1.2rem;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+/* Video */
+.video-section {
+    text-align: center;
+    padding: 60px 0;
+}
+
+.video-wrapper {
+    position: relative;
+    width: 100%;
+    max-width: 800px;
+    margin: 0 auto;
+    padding-bottom: 56.25%;
+    height: 0;
+}
+
+.video-wrapper iframe {
+    position: absolute;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+}
+
+/* CTA */
+.cta-button {
+    display: inline-block;
+    background: #d4af37;
+    color: white;
+    padding: 15px 30px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: 700;
+    font-size: 1.1rem;
+    transition: background 0.3s ease;
+    margin: 20px 0;
+}
+
+.cta-button:hover {
+    background: #b8962e;
+}
+
+/* Beneficios */
+.benefits-section {
+    padding: 60px 20px;
+    text-align: center;
+    background: rgba(255,255,255,0.9);
+    border-radius: 15px;
+    margin-bottom: 40px;
+}
+
+.benefits-section h2 {
+    font-family: 'Cormorant', serif;
+    font-size: 2rem;
+    margin-bottom: 40px;
+}
+
+.benefits-list {
+    list-style: none;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.benefits-list li {
+    font-size: 1.1rem;
+    margin-bottom: 15px;
+    text-align: left;
+    position: relative;
+    padding-left: 25px;
+}
+
+.benefits-list li::before {
+    content: '✔️';
+    position: absolute;
+    left: 0;
+}
+
+/* Quién está detrás */
+.about-section {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.about-section h2 {
+    font-family: 'Cormorant', serif;
+    font-size: 2rem;
+    margin-bottom: 40px;
+}
+
+.about-content {
+    display: flex;
+    align-items: center;
+    max-width: 800px;
+    margin: 0 auto;
+    text-align: left;
+    gap: 30px;
+}
+
+.about-content img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+}
+
+.about-text {
+    flex: 1;
+}
+
+/* Testimonios */
+.testimonials-section {
+    padding: 60px 20px;
+    background: rgba(255,255,255,0.95);
+    border-radius: 15px;
+    margin-bottom: 40px;
+    text-align: center;
+}
+
+.testimonials-section h2 {
+    font-family: 'Cormorant', serif;
+    font-size: 2rem;
+    margin-bottom: 40px;
+}
+
+.testimonials-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.testimonial-card {
+    background: white;
+    border-radius: 15px;
+    padding: 20px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.testimonial-card img {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    margin-bottom: 15px;
+}
+
+.testimonial-card h3 {
+    font-size: 1.2rem;
+    margin-bottom: 10px;
+}
+
+.testimonial-card p {
+    font-style: italic;
+}
+
+/* Proyectos */
+.projects-section {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.projects-section h2 {
+    font-family: 'Cormorant', serif;
+    font-size: 2rem;
+    margin-bottom: 40px;
+}
+
+/* Carrusel mejorado */
+.projects-carousel {
+    display: flex;
+    overflow-x: auto;
+    gap: 20px;
+    padding-bottom: 20px;
+    scroll-snap-type: x mandatory;
+    scroll-behavior: smooth; /* scroll suave */
+    -webkit-overflow-scrolling: touch;
+    position: relative;
+}
+
+/* Sombra lateral para indicar scroll */
+.projects-carousel::before,
+.projects-carousel::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    width: 40px;
+    height: 100%;
+    pointer-events: none;
+    z-index: 2;
+}
+
+.projects-carousel::before {
+    left: 0;
+    background: linear-gradient(to right, rgba(255,255,255,0.95), transparent);
+}
+
+.projects-carousel::after {
+    right: 0;
+    background: linear-gradient(to left, rgba(255,255,255,0.95), transparent);
+}
+
+/* Cada proyecto snap */
+.project-card {
+    flex-shrink: 0;
+    width: 300px;
+    height: 200px;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    scroll-snap-align: center;
+}
+
+.project-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+    .about-content {
+        flex-direction: column;
+        text-align: center;
+    }
+    .about-content img {
+        margin-bottom: 20px;
+    }
+}
+
+@media (max-width: 768px) {
+    .header-section h1 { font-size: 2rem; }
+    .header-section p { font-size: 1rem; }
+    .projects-carousel { gap: 15px; }
+    .project-card { width: 250px; height: 150px; }
+}
+
+@media (max-width: 480px) {
+    .container { padding: 0 10px; }
+    .header-section, .video-section, .benefits-section,
+    .about-section, .testimonials-section, .projects-section {
+        padding: 40px 0;
+    }
+    .benefits-list li { text-align: center; padding-left: 0; }
+    .benefits-list li::before { display: none; }
+    .testimonial-card { padding: 15px; }
+}
